@@ -1,0 +1,395 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #F6F1EC;
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+
+header{
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: calc(100% - 80px);
+
+    z-index: 100;
+    padding: 30px 40px;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* MENÚ */
+
+.menu{
+    list-style: none;
+    display: flex;
+    gap: 35px;
+}
+
+.menu li{
+    position: relative;
+}
+
+.menu a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: .3s;
+}
+
+.menu a:hover{
+    color: #d4a373;
+}
+
+/* SUBMENÚ */
+
+.submenu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: rgba(0,0,0,0.85);
+    border-radius: 15px;
+    min-width: 200px;
+    list-style: none;
+    overflow: hidden;
+    margin-top: 8px;
+}
+
+.submenu li{
+    padding: 14px 18px;
+}
+
+.submenu li:hover{
+    background: rgba(255,255,255,0.1);
+}
+
+.dropdown:hover .submenu{
+    display: block;
+}
+
+/* CONTENEDOR DEL SLIDER */
+
+.contenedorslider{
+    width: calc(100% - 80px);
+    height: calc(100vh - 40px);
+
+    margin: 20px auto;
+
+    border-radius: 40px;
+    overflow: hidden;
+
+    position: relative;
+
+    box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+}
+
+.contenedorslider p{
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+}
+/* SLIDER */
+
+.slider{
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.slide{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.slide.active{
+    opacity: 1;
+}
+
+.slide img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* TEXTO DEL SLIDER */
+
+.contenido-slider{
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    color: white;
+    z-index: 10;
+}
+
+.contenido-slider h1{
+    font-size: 70px;
+}
+
+.contenido-slider p{
+    font-size: 24px;
+    margin: 20px 0;
+}
+
+/* BOTONES */
+
+.boton-whatsapp{
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #D89AA4;
+    color: white;
+    font-weight: bold;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.boton-whatsapp:hover{
+    transform: scale(1.05);
+    background: #C98692;
+}
+
+/* PRODUCTOS */
+
+.productos{
+    padding: 70px 40px;
+}
+
+.titulo-productos{
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 40px;
+}
+
+/* CONTENEDOR CARDS */
+
+.contenedor-cards{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* CARD */
+
+.card{
+    width: 300px;
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    transition: .3s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+.card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* CONTENIDO DE CARD */
+
+.card-contenido{
+    padding: 20px;
+    text-align: center;
+}
+
+.card-contenido h3{
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.precio{
+    font-size: 24px;
+    color: #8b5e3c;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+}
+
+footer {
+    background-color: #C98692;
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+/* BANNER CONTACTO */
+
+.banner-contacto{
+    position: relative;
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+}
+
+.banner-contacto img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.banner-contacto h1{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    color: white;
+    font-size: 70px;
+    letter-spacing: 4px;
+
+    text-shadow: 3px 3px 10px rgba(0,0,0,0.4);
+}
+
+.contenedorcontacto{
+    background-color: #F5EDE8;
+    width: 80%;
+    margin: 40px auto;
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+
+    color: #5A4A4A;
+}
+
+.botonredinstagram,
+.botonredtiktok {
+    display: inline-block;
+    padding: 12px 20px;
+    margin: 10px 5px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    font-family: Arial, sans-serif;
+}
+
+/* Instagram */
+.botonredinstagram {
+    background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af);
+}
+
+/* TikTok */
+.botonredtiktok {
+    background: #000;
+    border: 2px solid #25f4ee;
+}
+
+/* Hover Instagram */
+.botonredinstagram:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(221, 42, 123, 0.4);
+}
+
+/* Hover TikTok */
+.botonredtiktok:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(37, 244, 238, 0.4);
+}
+
+.contenedorcontacto h2{
+    font-family: 'Times New Roman', Times, serif;
+    color: #5A4A4A;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   RESPONSIVE MOBILE FIX
+========================= */
+
+@media (max-width: 768px) {
+
+    /* HEADER */
+    header {
+        position: relative;
+        top: 0;
+        left: 0;
+        transform: none;
+        width: 100%;
+        padding: 15px;
+        background: rgba(0,0,0,0.6);
+    }
+
+    .menu {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .menu a {
+        font-size: 16px;
+    }
+
+    /* SLIDER */
+    .contenedorslider {
+        width: 100%;
+        height: 70vh;
+        border-radius: 0;
+        margin: 0;
+    }
+
+    .contenido-slider h1 {
+        font-size: 38px;
+    }
+
+    .contenido-slider p {
+        font-size: 18px;
+    }
+
+    /* PRODUCTOS */
+    .productos {
+        padding: 40px 20px;
+    }
+
+    .titulo-productos {
+        font-size: 28px;
+    }
+
+    .contenedor-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    /* CONTACTO */
+    .banner-contacto h1 {
+        font-size: 40px;
+    }
+
+    .contenedorcontacto {
+        width: 90%;
+        padding: 20px;
+    }
+}
